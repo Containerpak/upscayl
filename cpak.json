@@ -4,7 +4,7 @@
   "name": "Upscayl",
   "description": "Upscale images with local AI models.",
   "version": "2.15.0",
-  "image": "ghcr.io/containerpak/upscayl@sha256:86fb22370aebe7f943650ad08afe3b8f9b587f4c582cb7b16abe8a95c43f731f",
+  "image": "ghcr.io/containerpak/upscayl@sha256:2e96f408337fe3acc33ab5658c69459aecc81c17df58f757a9727ee7ae129bcc",
   "binaries": [
     "/usr/bin/upscayl"
   ],
